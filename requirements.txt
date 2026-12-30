@@ -1,0 +1,7 @@
+numpy
+scikit-learn
+fastapi
+uvicorn
+psycopg[binary]
+httpx
+pytest

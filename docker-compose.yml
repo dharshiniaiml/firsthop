@@ -1,0 +1,6 @@
+# Local development only.
+services:
+  db:
+    image: yugabytedb/yugabyte:latest
+    command: ["bin/yugabyted", "start", "--background=false"]
+    ports: ["127.0.0.1:5433:5433"]

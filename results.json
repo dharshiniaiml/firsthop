@@ -1,0 +1,141 @@
+{
+ "scenarios": 1000,
+ "by_minutes_per_hold": {
+  "1": {
+   "freeze_in_order": {
+    "mean_secured_pct": 92.4,
+    "innocent_accounts_frozen_per_case": 1.26,
+    "innocent_rupees_blocked_per_case": 180127,
+    "disputed_rupees_held_from_innocent_per_case": 0
+   },
+   "largest_first": {
+    "mean_secured_pct": 93.4,
+    "innocent_accounts_frozen_per_case": 0.0,
+    "innocent_rupees_blocked_per_case": 0,
+    "disputed_rupees_held_from_innocent_per_case": 21693
+   },
+   "firsthop": {
+    "mean_secured_pct": 93.7,
+    "innocent_accounts_frozen_per_case": 0.0,
+    "innocent_rupees_blocked_per_case": 0,
+    "disputed_rupees_held_from_innocent_per_case": 21546
+   },
+   "firsthop_minus_largest_first": {
+    "points": 0.26,
+    "ci95": [
+     0.15,
+     0.37
+    ]
+   },
+   "firsthop_minus_freeze_in_order": {
+    "points": 1.33,
+    "ci95": [
+     1.11,
+     1.56
+    ]
+   }
+  },
+  "3": {
+   "freeze_in_order": {
+    "mean_secured_pct": 89.3,
+    "innocent_accounts_frozen_per_case": 1.57,
+    "innocent_rupees_blocked_per_case": 220418,
+    "disputed_rupees_held_from_innocent_per_case": 0
+   },
+   "largest_first": {
+    "mean_secured_pct": 92.0,
+    "innocent_accounts_frozen_per_case": 0.0,
+    "innocent_rupees_blocked_per_case": 0,
+    "disputed_rupees_held_from_innocent_per_case": 23217
+   },
+   "firsthop": {
+    "mean_secured_pct": 92.7,
+    "innocent_accounts_frozen_per_case": 0.0,
+    "innocent_rupees_blocked_per_case": 0,
+    "disputed_rupees_held_from_innocent_per_case": 22688
+   },
+   "firsthop_minus_largest_first": {
+    "points": 0.65,
+    "ci95": [
+     0.47,
+     0.82
+    ]
+   },
+   "firsthop_minus_freeze_in_order": {
+    "points": 3.37,
+    "ci95": [
+     2.95,
+     3.8
+    ]
+   }
+  },
+  "5": {
+   "freeze_in_order": {
+    "mean_secured_pct": 86.8,
+    "innocent_accounts_frozen_per_case": 1.76,
+    "innocent_rupees_blocked_per_case": 244449,
+    "disputed_rupees_held_from_innocent_per_case": 0
+   },
+   "largest_first": {
+    "mean_secured_pct": 90.9,
+    "innocent_accounts_frozen_per_case": 0.0,
+    "innocent_rupees_blocked_per_case": 0,
+    "disputed_rupees_held_from_innocent_per_case": 23845
+   },
+   "firsthop": {
+    "mean_secured_pct": 91.9,
+    "innocent_accounts_frozen_per_case": 0.0,
+    "innocent_rupees_blocked_per_case": 0,
+    "disputed_rupees_held_from_innocent_per_case": 23387
+   },
+   "firsthop_minus_largest_first": {
+    "points": 0.97,
+    "ci95": [
+     0.75,
+     1.2
+    ]
+   },
+   "firsthop_minus_freeze_in_order": {
+    "points": 5.05,
+    "ci95": [
+     4.5,
+     5.59
+    ]
+   }
+  },
+  "10": {
+   "freeze_in_order": {
+    "mean_secured_pct": 82.8,
+    "innocent_accounts_frozen_per_case": 2.16,
+    "innocent_rupees_blocked_per_case": 296657,
+    "disputed_rupees_held_from_innocent_per_case": 0
+   },
+   "largest_first": {
+    "mean_secured_pct": 89.3,
+    "innocent_accounts_frozen_per_case": 0.0,
+    "innocent_rupees_blocked_per_case": 0,
+    "disputed_rupees_held_from_innocent_per_case": 25547
+   },
+   "firsthop": {
+    "mean_secured_pct": 90.6,
+    "innocent_accounts_frozen_per_case": 0.0,
+    "innocent_rupees_blocked_per_case": 0,
+    "disputed_rupees_held_from_innocent_per_case": 24538
+   },
+   "firsthop_minus_largest_first": {
+    "points": 1.28,
+    "ci95": [
+     1.0,
+     1.56
+    ]
+   },
+   "firsthop_minus_freeze_in_order": {
+    "points": 7.84,
+    "ci95": [
+     7.12,
+     8.56
+    ]
+   }
+  }
+ }
+}
